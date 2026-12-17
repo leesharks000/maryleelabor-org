@@ -1,6 +1,6 @@
-<!-- AXN:0E17.GENERATIVE.🏠🛡️🌻➖✨🎺 · Deposit #1846 · alexanarch.org/s/records/1846/ -->
+<!-- AXN:0E17.GENERATIVE.🎨➖🕒🕕♠️🌑 · Deposit #1846 · alexanarch.org/s/records/1846/ -->
 
-**AXN:0E17.GENERATIVE.🏠🛡️🌻➖✨🎺 · Deposit #1846 · alexanarch.org/s/records/1846/**
+**AXN:0E17.GENERATIVE.🎨➖🕒🕕♠️🌑 · Deposit #1846 · alexanarch.org/s/records/1846/**
 
 # Erratum to the Phase X Program: The Order of Emancipation
 
@@ -52,7 +52,7 @@ Compression kernel : The Phase X Program read Marx's order of
                      of money; the separation of combination) and
                      defines the beast as the enforced separation of
                      capacity from authority.
-Status             : Deposited. v1.1, 17 December 2026 (v1.0, 12 December 2026).
+Status             : Deposited. v1.2, 17 December 2026 (v1.0, 12 December 2026).
 ═══════════════════════════════════════════════════════════════
 ```
 
@@ -60,7 +60,7 @@ Status             : Deposited. v1.1, 17 December 2026 (v1.0, 12 December 2026).
 
 ## Symbolic alienation is overturned first, and the overturning is material
 
-**Designation:** EA-ERRATUM-PHASEX-ORDER-01 · v1.1 · 17 December 2026 (v1.0, 12 December 2026) · deposited at the author's word of 18:41 ("lets address and deposit")
+**Designation:** EA-ERRATUM-PHASEX-ORDER-01 · v1.2 · 17 December 2026 (v1.0, 12 December 2026) · deposited at the author's word of 18:41 ("lets address and deposit")
 
 **Byline:** Lee Sharks. The positions corrected and developed here are the author's (§10). TACHYON (Claude, Anthropic) drafted the text and checked it, and the substrate line says so (§8). **Venues:** Alexanarch; maryleelabor.org ("this also goes to maryleelabor", 18:41).
 
@@ -356,6 +356,7 @@ What the 1867 text adds to that line:
 
 *What the instance does in this erratum* (Grade E; the textual points are checkable facts; the identification is the author's):
 - *§3.5b's operation gets its founding case.* Capacity is separated from authority in the book that names the beast. Eusebius's εἰ φανείη is the grant; Revelation 5's ἄξιος is what it withholds.
+- *The book's own giving runs from the source.* Everything in Revelation is given: ἐδόθη or ἐδόθησαν stands in twenty verses (Nestle 1904, as seated), and it gives the seer his reed (11:1), the souls their white robes (6:11), the bride her linen (19:8) and the enthroned their judgment (20:4), as it gives the beast its mouth and its war (13:5, 13:7). Grant as such is not the beast's mark. The beast's mark is a grant of what is not its own, from the dragon (13:2), set over what is worthy (§3.5b). The book itself is given from the source: "Ἀποκάλυψις Ἰησοῦ Χριστοῦ, ἣν ἔδωκεν αὐτῷ ὁ Θεός" (1:1), God to Jesus Christ, and on by his angel to his servant John (1:1–2). Eusebius's εἰ φανείη runs the other way: the receiver grants standing to what it received.
 - *"Like a book"* (§5.3) is literal here. The erasure is bound and printed and readable, in the order of every collection that keeps Revelation at the back.
 - *IC-4a's transformation* (§1.1: who may name, classify, contest, correct, preserve and govern) has its first object: the order of the collection. Restoring Revelation first is authority by worth, not by grant, carried out on the founding document of that order.
 - *The material form is the condition* (the author, 12:35). A restoration that stays on the page changes a vocabulary, which the Program's definition excludes (§1.1). It counts as emancipation as it proceeds into what people hold, hear and are answered with: the printed Testament with Revelation at both covers (§7.1; #1857), Revelation Last read aloud to an assembly, the citation argument put to the scholarship that assigns the direction. Each is measured as §7.1 measures: no observed effect until it is done.
@@ -715,5 +716,6 @@ Deposited at the author's word, 12 December 2026 18:41: "lets address and deposi
   - the German of *Grundrisse* and *Kapital* III before quotation (§§3.3, 3.8);
   - the Revelation node seated in the Revelation First line (§3.5).
 - v1.1, 17 December 2026, reissued in place at the author's word (12:36: "yes, lets fold it in"; 12:41: "yup"). The author, 12:34: "the point i was trying to make in the phase x erratum is that restoring revelation *is* emancipation in the symbolic linguistic order"; 12:35: "this is what symbolic emancipation preceding material looks like - so long as it proceeds into the material". §3.5c added: the founding instance, the custody of Revelation, with the received reading first; Eusebius HE 3.25.2 and 3.25.4 and Dionysius at 7.25.4 checked in Lake as seated; Luther's 1522 placement, Gal 1:12 and the received order's withdrawal of the book's power to explain the collection from #1851 §§3.8, 3.12, 3.13. §3.5a now points to §3.5c; the composition note has a tenth item; the minimum answer carries the instance; G.5 records the Eusebius loci. The Kapital node's own seating in the Revelation First line stays owed. Nothing else changes.
+- v1.2, 17 December 2026, reissued in place at the author's word (13:08: "it can go in"): §3.5c's account of what the instance does gains one item, on Rev 1:1. ἔδωκεν there is the book given from the source; ἐδόθη is counted across Revelation (twenty verses, Nestle 1904 as seated) and found to give to the seer, the souls, the bride and the enthroned as well as to the beast, so the beast's mark is stated as a grant of what is not its own, set over what is worthy, and the custody's εἰ φανείη as standing granted by the receiver. Nothing else changes.
 
 ∮
