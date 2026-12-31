@@ -97,7 +97,7 @@ def card(r):
 
 def page(path, title, desc, body, ld):
     return (BH.head(e(title), e(desc), path).replace("</head>", f'<script type="application/ld+json">{ld}</script>{CSS}</head>')
-            + "<body>" + BH.header() + BH.nav("/aggregators").replace('<a href="/archive">Archive</a></div>', '<a href="/archive">Archive</a><a class="active" href="/aggregators">Left &amp; Labor</a></div>') + f'<main class="agg">{body}</main>' + BH.footer())
+            + "<body>" + BH.header() + BH.nav("/aggregators").replace('<a href="/archive">Archive</a></div>', '<a href="/archive">Archive</a><a class="active" href="/aggregators">Left &amp; Labor</a><a href="/where">Where</a></div>') + f'<main class="agg">{body}</main>' + BH.footer())
 
 
 def index():
